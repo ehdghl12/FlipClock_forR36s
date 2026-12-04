@@ -13,7 +13,7 @@ https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
 <table align="center">
   <tr>
     <td valign="top">
-      <img src="source/r36s.png" width="500" alt="Flip Clock on R36S">
+      <img src="source/r36s.png" width="800" alt="Flip Clock on R36S">
     </td>
     <td valign="top">
       <img src="source/7by7.png" width="500" alt="49 color combinations">
