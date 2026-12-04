@@ -1,6 +1,7 @@
 # 36s
 
-
+👉 **Latest Version**
+https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
 <p align="center">
   <img src="source/main.png" width="800">
 </p>
