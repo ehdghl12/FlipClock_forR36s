@@ -43,11 +43,11 @@ https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
     <td valign="middle" align="left">
       <strong>설정 / Settings</strong>
       <ul>
-        <li>시간을 수동으로 조정하세요. 기본값은 R36S의 시스템 시간입니다.</li>
+        <li>시간을 수동으로 조정하세요.<by>기본값은 R36S의 시스템 시간입니다.</li>
         <li>밝기를 조절하세요. (20%, 40%, 60%, 80%, 100%)</li>
         <li>플립 사운드를 켜거나 끄세요.</li>
         <br/>
-        <li>Set the time manually. By default, the app uses the R36S system clock.</li>
+        <li>Set the time manually.<br>By default, the app uses the R36S system clock.</li>
         <li>Adjust the brightness (20%, 40%, 60%, 80%, or 100%).</li>
         <li>Turn the flip sound on or off.</li>
       </ul>
