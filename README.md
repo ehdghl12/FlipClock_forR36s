@@ -23,7 +23,7 @@ https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
 <table align="center">
   <tr>
     <td valign="middle">
-      <img src="source/main.png" width="800" alt="메인 화면">
+      <img src="source/main.png" width="640" alt="메인 화면">
     </td>
     <td valign="middle" align="left">
       <strong>메인화면 / Main</strong>
@@ -38,7 +38,7 @@ https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
   </tr>
   <tr>
     <td valign="middle">
-      <img src="source/settings.png" width="800" alt="설정 화면">
+      <img src="source/settings.png" width="640" alt="설정 화면">
     </td>
     <td valign="middle" align="left">
       <strong>설정 / Settings</strong>
