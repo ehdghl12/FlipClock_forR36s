@@ -1,4 +1,7 @@
-# Flip Clock for R36s
+>
+<p align="center">
+  <img src="source/BN.gif" width="3000">
+</p>
 
 👉 **Download**
 https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
@@ -9,11 +12,6 @@ https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
 > 현재까지 확인된 지원기기
 `R36s`
 
-***
->
-<p align="center">
-  <img src="source/BN.gif" width="3000">
-</p>
 
 
 ***
