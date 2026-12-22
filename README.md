@@ -12,7 +12,7 @@ https://github.com/ehdghl12/36s/releases/download/v1.0.0/R36sFlipClock.zip
 > Extract the ZIP file, then copy `Flip Clock.sh` and the `flipclock` folder to `EASYROMS/ports` on your R36S SD card.
 <br/>Turn on your device and launch `Flip Clock` from the **PORTS** menu.
 
-> 현재까지 확인된 지원기기(Confirmed compatible devices)
+>> 현재까지 확인된 지원기기(Confirmed compatible devices)
 `R36s`
 
 
